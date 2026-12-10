@@ -1,0 +1,14 @@
+.idea/
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+/static-analysis.md
+/server/*.log
+/server/*.lck
+/server/*.tmp
+/server/*.script
+/server/*.properties
+/server/*.data
+/server/*.backup
+/server/*.lobs
